@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: schanta_tools
+Version: 0.0.0
+Summary: Ryan Schanta's Tools :)
+Author: Ryan Schanta
+Author-email: rschanta@uw.com
+License: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Requires-Python: >=3.8
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: license
+Dynamic: requires-python
+Dynamic: summary
